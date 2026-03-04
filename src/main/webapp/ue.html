@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestion UE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="ue.html">UE</a>
+    <a href="module.html">Modules</a>
+</div>
+
+<div class="container">
+
+    <h2>Gestion Unités d'Enseignement</h2>
+
+    <input id="code" placeholder="Code">
+    <input id="domaine" placeholder="Domaine">
+    <input id="responsable" placeholder="Responsable">
+    <input id="credits" placeholder="Crédits">
+    <input id="semestre" placeholder="Semestre">
+
+    <button class="btn-add" onclick="ajouterUE()">Ajouter</button>
+    <button class="btn-update" onclick="modifierUE()">Modifier</button>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Code</th>
+            <th>Domaine</th>
+            <th>Responsable</th>
+            <th>Crédits</th>
+            <th>Semestre</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="ueTable"></tbody>
+    </table>
+
+</div>
+
+<script src="js/ue.js"></script>
+</body>
+</html>

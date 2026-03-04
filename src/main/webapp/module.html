@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestion Modules</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="ue.html">UE</a>
+    <a href="module.html">Modules</a>
+</div>
+
+<div class="container">
+
+    <h2>Gestion Modules</h2>
+
+    <input id="matricule" placeholder="Matricule">
+    <input id="nom" placeholder="Nom">
+    <input id="coefficient" placeholder="Coefficient">
+    <input id="volumeHoraire" placeholder="Volume Horaire">
+
+    <select id="type">
+        <option value="TRANSVERSAL">TRANSVERSAL</option>
+        <option value="PROFESSIONNEL">PROFESSIONNEL</option>
+        <option value="RECHERCHE">RECHERCHE</option>
+    </select>
+
+    <input id="ueCode" placeholder="Code UE">
+
+    <button class="btn-add" onclick="ajouterModule()">Ajouter</button>
+    <button class="btn-update" onclick="modifierModule()">Modifier</button>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Matricule</th>
+            <th>Nom</th>
+            <th>Coef</th>
+            <th>VH</th>
+            <th>Type</th>
+            <th>UE</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="moduleTable"></tbody>
+    </table>
+
+</div>
+
+<script src="js/module.js"></script>
+</body>
+</html>
